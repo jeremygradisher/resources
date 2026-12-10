@@ -1033,7 +1033,5 @@ Postmark::ApiClient.new(ENV["POSTMARK_API_TOKEN"]).deliver(
 
 ---
 
-Adjusted notes again. 
-
 # Share the knowledge. Let's build!!!
 
